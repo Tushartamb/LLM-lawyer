@@ -182,32 +182,7 @@ Do not delete the ChromaDB directory unless you intend to rebuild the vector dat
 - Understand legal concepts in plain language.
 - Explore possible next steps for a legal issue.
 
-## Limitations and responsible use
 
-- Answers depend on the quality, coverage, and freshness of the source documents.
-- The model may misunderstand facts or generate incorrect information.
-- The assistant may not know all facts or procedural requirements relevant to a user's situation.
-- Do not rely on the assistant as the sole source for legal decisions, court filings, or deadlines.
-- Protect your documents because they may contain confidential or sensitive information.
 
-## Future improvements
 
-- Add source citations and direct links for retrieved legal provisions.
-- Improve retrieval using metadata filtering and hybrid search.
-- Add document management, including listing and deleting documents.
-- Add conversation history and session management.
-- Improve source verification and handling of conflicting information.
-- Add automated tests, logging, and stronger file validation.
 
-## Contributing
-
-Contributions and suggestions are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make and test your changes.
-4. Submit a pull request describing your changes.
-
-## License
-
-Add the license that applies to this project before publishing or distributing it. Do not assume the project is open source until a license has been selected.
