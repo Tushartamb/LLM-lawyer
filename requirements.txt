@@ -1,0 +1,11 @@
+langchain-core
+pymupdf
+langchain-text-splitters
+sentence-transformers 
+langchain-huggingface
+chromadb 
+langchain-chroma
+langchain-google-genai 
+python-dotenv
+fastapi
+streamlit

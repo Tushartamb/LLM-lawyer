@@ -1,0 +1,27 @@
+[project]
+name = "lawyer-rag-assistant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tushar Tambe", email = "tushartambejj@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.162.5",
+    "langchain-chroma>=1.1.0",
+    "langchain-core>=1.7.7",
+    "langchain-google-genai>=4.4.3",
+    "langchain-huggingface>=1.2.3",
+    "langchain-text-splitters>=1.1.3",
+    "pymupdf>=1.28.2",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.65.0",
+]
+
+[project.scripts]
+lawyer-rag-assistant = "lawyer_rag_assistant:main"
+
+
